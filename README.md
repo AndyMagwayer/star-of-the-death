@@ -1,5 +1,13 @@
 # star-of-the-death
 
+## Death Star CSS Scene
+
+The current browser entry point draws a Death Star-inspired scene with repeated panel elements and a stylesheet.
+
+Run the HTML/CSS scene directly in a browser. The older Python-style game notes below are not launch instructions for this frontend.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
 ![Image & gif of the star of the death
 ](https://github.com/AndyMagwayer/star-of-the-death/blob/main/star-of-the-death.gif)
 
