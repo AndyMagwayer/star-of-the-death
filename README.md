@@ -78,3 +78,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 ## License
 
 This project is licensed under the [MIT License](https://www.bcbe.org/cms/lib/AL01901374/Centricity/Domain/1760/Coping%20Skills%20Toolkit.pdf). Feel free to use and modify the code as per the license terms.
+
+## Animation timing map
+
+[`main.css`](main.css) layers a 3-second floating motion and shadow with a 6-second rotate loop, a 10-second hologram loop, and a 7-second alternating hologram failure. If you retime the scene, preview long enough to see those separate loops interact; a single 3-second preview only shows the shortest cycle.
