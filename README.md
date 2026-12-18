@@ -78,3 +78,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 ## License
 
 This project is licensed under the [MIT License](https://www.bcbe.org/cms/lib/AL01901374/Centricity/Domain/1760/Coping%20Skills%20Toolkit.pdf). Feel free to use and modify the code as per the license terms.
+
+## Scale the scene with its shared size
+
+[`main.css`](main.css) defines `--height` as 300 px and derives the globe, shadow and several glow offsets from it. Try adjusting the shared size first when embedding a smaller preview; scaling individual layers can leave the glow or base misaligned.
