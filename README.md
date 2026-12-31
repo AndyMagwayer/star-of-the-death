@@ -78,3 +78,7 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 ## License
 
 This project is licensed under the [MIT License](https://www.bcbe.org/cms/lib/AL01901374/Centricity/Domain/1760/Coping%20Skills%20Toolkit.pdf). Feel free to use and modify the code as per the license terms.
+
+## A still preview for reduced motion
+
+The visual scene uses several independent infinite animations in [main.css](main.css), including the moving sphere texture, floating shell, scan band, pedestal shadow and beam. Pausing the outer shell alone does not stop the animations on its children and pseudo-elements. For a reduced-motion variant, choose and verify a static pose for all five layers together, so the projection remains legible with the animation disabled. The current stylesheet has no `prefers-reduced-motion` override.
