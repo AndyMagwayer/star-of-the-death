@@ -78,3 +78,8 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 ## License
 
 This project is licensed under the [MIT License](https://www.bcbe.org/cms/lib/AL01901374/Centricity/Domain/1760/Coping%20Skills%20Toolkit.pdf). Feel free to use and modify the code as per the license terms.
+
+
+## Check mask compatibility separately from animation
+
+The sphere in [main.css](main.css) overlays two repeating linear masks, and the projector beam combines a polygon clip with radial masks. Both prefixed and standard declarations are present. In a browser that does not support a mask layer, the underlying cyan surface can remain visible without its intended scan-line texture. Compare the sphere and beam independently in a local preview with the mask declarations disabled, then decide which simple solid or gradient fallback still communicates the hologram effect. This is a source-derived compatibility check, not a browser test.
