@@ -78,3 +78,8 @@ This portfolio website serves as a showcase of my skills, projects, and experien
 ## License
 
 This project is licensed under the [MIT License](https://www.bcbe.org/cms/lib/AL01901374/Centricity/Domain/1760/Coping%20Skills%20Toolkit.pdf). Feel free to use and modify the code as per the license terms.
+
+
+## Panel proportions in the texture strip
+
+In [main.css](main.css), each `.panel` starts with `width: 1%` and `flex-grow: 1`. The `x2` through `x5` modifiers change the grow factor, not the starting width. They therefore distribute the remaining row space in relative weights; they are not exact multiples of the final unmodified panel width. When adding a strip pattern, compare the row at two sizes and preserve its inter-panel spacing rather than assuming a fixed five-to-one width ratio.
